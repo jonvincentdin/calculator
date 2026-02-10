@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+
+<html>
+
+<head>
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="./styles.css">
+
+</head>
+
+<body>
+
+    <div class="calculator">
+        <div class="display" id="display">
+            <p id="output" class="output"></p>
+        </div>
+        
+        <table class="inputs">
+            <tr>
+                <td></td>
+                <td class="power" id="reset" onclick="reset_fields()">C</td>
+                <td class="power" id="clear" onclick="clear_fields()">CE</td>
+                <td class="power" id="clear" onclick="clear_once()">→</td>
+                <td class="power" id="power">ON</td>
+            </tr>
+            <tr>
+                <td onclick="display(7)">7</td>
+                <td onclick="display(8)">8</td>
+                <td onclick="display(9)">9</td>
+                <td class="operators" id="operators"></td>
+                <td class="operators" id="operators"></td>
+            </tr>
+            <tr>
+                <td onclick="display(4)">4</td>
+                <td onclick="display(5)">5</td>
+                <td onclick="display(6)">6</td>
+                <td class="operators" id="operators" onclick="operators_functions('*')">x</td>
+                <td class="operators" id="operators" onclick="operators_functions('/')">&divide;</td>
+            </tr>
+            <tr>
+                <td onclick="display(1)">1</td>
+                <td onclick="display(2)">2</td>
+                <td onclick="display(3)">3</td>
+                <td rowspan="2" class="operators" id="operators" onclick="operators_functions('+')">+</td>
+                <td class="operators" id="operators" onclick="operators_functions('-')">-</td>
+            </tr>
+            <tr>
+                <td onclick="display(0)">0</td>
+                <td onclick="display(-1)">00</td>
+                <td onclick="dot_activator()">.</td>
+                <td class="operators" id="operators" onclick="operators_functions('=')">=</td>
+            </tr>
+        </table>
+
+    </div>
+
+
+</body>
+
+<script src="./script.js"></script>
+
+</html>
